@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-nocturno.svg">
-  <img alt="almost normal labs" src="./assets/banner-riso.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/almost-normal-labs/.github/main/profile/assets/banner-nocturno.svg">
+  <img alt="almost normal labs" src="https://raw.githubusercontent.com/almost-normal-labs/.github/main/profile/assets/banner-riso.svg" width="100%">
 </picture>
 
 **Independent digital tools & open-science research — made in Mexico.**
